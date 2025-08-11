@@ -1,0 +1,2 @@
+Error encountered opening file 'test-s.txt.'
+Error code: Too many levels of symbolic links.

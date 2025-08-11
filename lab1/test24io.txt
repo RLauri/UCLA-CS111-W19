@@ -1,0 +1,5 @@
+Error: '--wait' unable to complete for child process 7248.
+Error code: No child processes.
+Error encountered duplicating file descriptors to run command './grading_helper'.
+Error code: Bad file descriptor.
+exit 1 ./grading_helper 11 

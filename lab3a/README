@@ -1,0 +1,12 @@
+NAME: Ryan Lauri
+EMAIL: rlauri01@gmail.com
+UID: 105021006
+
+FILES INCLUDED 
+~~~~~~~~~~~~~~
+parser.cpp - single C++ source code file for this project
+parser.h - matching header for this source code file, defines structs and consts
+ext2_fs.h - ext2 header from project spec
+Makefile - functional makefile, makes and cleans properly
+
+indirects do not work

@@ -1,0 +1,2 @@
+Error encountered opening file 'test1_none_exist.txt.'
+Error code: No such file or directory.

@@ -1,0 +1,17 @@
+NAME: Ryan Lauri
+ID: 105021006
+EMAIL: rlauri01@gmail.com
+
+Included Files
+~~~~~~~~~~~~~~
+lab3b.py - a single Python 3 source code module implementing lab 3b's objectives. File begins by starting the Python 3 interpreter
+at the location it is stored on the SEASNet Linux server 9 (as found with the 'which' command).
+README- this file.
+Makefile: This make file implements the default build behavior in addition to the mandated 'dist' and 'clean' options. In order to
+"build" the Python file, I first removed any file called lab3b (as "ln won't repalce files) and then created a symbolic link to the
+file called 'lab3b' and gave it eecutable permissions. 
+
+Limitations
+~~~~~~~~~~~
+Although this code fully passes the sanity check, I haven't implemented a complete parent link consistency check for the directory
+inodes, only a partial check for the root node. 

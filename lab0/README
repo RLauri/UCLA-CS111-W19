@@ -1,0 +1,70 @@
+NAME: Ryan Lauri
+EMAIL: ryanlauri@g.ucla.edu
+ID: 105021006
+
+File Descriptions
+#################
+
+lab0.c: C source code file for the project, fully implements the read/write operation and options as specified in the spec
+Useage:
+--input=*filename* (uses the specified file as input)
+--output=*filename* (creates the file and writes output to it)
+--segfault (forces a segmentation fault immediately)
+--catch (sets up a handler to monitor for a caused segfault and produces an error message if one is produced
+--dump-core (dumps core on segfaults, turns off --catch if it was previously stated)
+
+Makefile: make file for the project
+Useage:
+make all: compiles the project into a file called 'lab0'
+make clean: removes the compiled file 'lab0' and the project tarball
+make dist: creates a tarball of the project submission
+make check: runs smoke test cases
+
+backtrace.png: screenshot of a terminal window showing a GDB session showing a segfault and associated stack-trace
+
+breakpoint.png: screenshot of a terminal window showing a GDB session showing a breakpoint and variable inspection
+
+
+Smoke-Check Cases With Comments
+###############################
+
+badin: # tests that the program exits with status 2 when the input option can't be opened
+        rm -f testinput;
+        ./lab0 --input=testinput; test $$? -eq 2;
+
+badout: # tests that the program exits with status 3 when the output option can't be written to/overwritten
+        touch mockinput;
+        touch badoutput;
+        chmod 000 badoutput;
+        ./lab0 --input=mockinput --output=badoutput; test $$? -eq 3;
+        rm -f mockinput;
+        rm -f badoutput;
+
+segfault: # tests that the program creates a segfault and exits with status code 139, and still does this when it had --catch enabled then disabled with --dump-core
+        ./lab0 --segfault; test $$? -eq 139;
+        ./lab0 --catch --dump-core --segfault; test $$? -eq 139;
+
+catch: # tests that the program exits with status 4 when --catch is enabled and a segfault is triggered
+        ./lab0 --catch --segfault; test $$? -eq 4;
+
+normalop: # tests that the program finishes successfully (exits with status 0) under basic input output option mixtures
+        touch mockinput;
+        touch mockoutput;
+        ./lab0 < mockinput > mockoutput; test $$? -eq 0;
+        ./lab0 --input=mockinput --output=mockoutput; test $$? -eq 0;
+        ./lab0 --input=mockinput > mockoutput; test $$? -eq 0;
+        ./lab0 --output=mockoutput < mockinput; test $$? -eq 0;
+        rm -f mockinput;
+        rm -f mockoutput;       
+
+
+
+Additional Research
+###################
+
+I used the below two links to better understand how to implement signal handler functions and use strerror for the error messages as a means to make them more detailed.
+
+https://www.geeksforgeeks.org/signals-c-language/
+http://www.cplusplus.com/reference/cstring/strerror/
+
+

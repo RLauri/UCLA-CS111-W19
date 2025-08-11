@@ -1,0 +1,14 @@
+NAME: Ryan Lauri
+EMAIL: ryanlauri@g.ucla.edu
+ID: 105021006
+
+This is my submission for Lab 1B of winter 2019 CS111. Currently, I haven't found any limitations within the test cases provided in the sanity check, but my code is still very unstructured and I'm planning on seperating it all up into multiple files with headers and far less global variables (more dynamic allocation instead) for 1C. 
+
+My test cases are lacking although they meet the 3 minimum lmit. I'm currently turning this in late (and as a jumbled single source code file without comprehensive test cases) as I've been sick with mono since the end of week 1.
+
+File descriptions
+#################
+lab1.c - single C source code file for the project
+Makefile - Make file for the program, make will built the program into a file 'simpsh', clean removes the tarball and 'simpsh' file, check runs a basic test script (broadly checks for some basic errors and meets the test case requirements, working on coming up with more comprehensive test cases), dist makes a tarball of all of these files and this README
+README - this file
+

@@ -1,0 +1,3 @@
+Invalid usage: option '--command' requires at least 4 arguments.
+
+Valid usage: --command i o e cmd args (run command cmd with arguments args using i as stdin, o as stdout, and e as stderr

@@ -1,0 +1,10 @@
+Total: 669 samples
+     587  87.7%  87.7%      665  99.4% threadLocker
+      62   9.3%  97.0%       62   9.3% __strcmp_avx2
+      10   1.5%  98.5%       10   1.5% SortedList_insert
+       4   0.6%  99.1%        4   0.6% SortedList_lookup
+       3   0.4%  99.6%        3   0.4% __random_r
+       2   0.3%  99.9%        2   0.3% _init
+       1   0.1% 100.0%        1   0.1% __srandom_r
+       0   0.0% 100.0%        4   0.6% __libc_start_main
+       0   0.0% 100.0%      665  99.4% start_thread

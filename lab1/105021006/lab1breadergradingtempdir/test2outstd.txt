@@ -1,0 +1,8 @@
+total 48
+drwxr-xr-x 3 ryan ryan  4096 Feb  2 23:54 .
+drwxr-xr-x 3 ryan ryan  4096 Feb  2 23:54 ..
+-rw-r--r-- 1 ryan ryan  5027 Feb  2 23:54 lab1-105021006.tar.gz
+drwxr-xr-x 2 ryan ryan  4096 Feb  2 23:54 lab1breadergradingtempdir
+-rw-r--r-- 1 ryan ryan 18769 Feb  2 23:36 lab1.c
+-rw-r--r-- 1 ryan ryan   780 Feb  2 23:46 Makefile
+-rw-r--r-- 1 ryan ryan  1091 Feb  2 23:46 README
