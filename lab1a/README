@@ -1,0 +1,15 @@
+NAME: Ryan Lauri
+EMAIL: ryanlauri@g.ucla.edu
+ID: 105021006
+
+This is my submission for Lab 1C of winter 2019 CS111. Currently, I haven't found any limitations with my code provided that it functions as it should according to the spec,
+but the code could definitely use modularization if I wanted this to be production-ready. As far as speed goes, this code generally should beat bash based on my testing,
+but you might be better off using dash in some cases.
+
+File descriptions
+#################
+lab1.c - single C source code file for the project
+Makefile - Make file for the program, make will built the program into a file 'simpsh', clean removes the tarball and 'simpsh' file, check runs a basic test script (broadly checks for basic errors as per the spec for how the code should work), dist makes a tarball of all of these files and this README
+README - this file
+lab1C_105021006.pdf - lab report detailing my testing methodology, results, and conclusions as per testing the performance of my simpsh implementation vs bash and dash.
+

@@ -1,0 +1,7 @@
+Invalid Usage: option '--default' requires argument(s)
+
+Valid Usage:
+--rdonly *f*             (opens the file *f* for reading only)
+--wronly *f*             (opens the file *f* for writing only)
+--verbose                (outputs lines of each option to std output as they're executed
+--command i o e cmd args (run command cmd with arguments args using i as stdin, o as stdout, and e as stderr

@@ -1,0 +1,9 @@
+#! /usr/local/bin/bash
+
+{
+find ~/. -type f -name "*.o" | sed “s/ee/cs/g” | shuf | cat
+time -p 
+sleep 5 
+ls -ail ./io3.txt 
+} >>io3.txt 2>>error3.txt
+times

@@ -1,0 +1,7 @@
+#! /usr/local/bin/bash
+
+{
+shuf < bigfile.txt | sort -R | cat | wc -lLmw 
+find ~/. -type f -name "*.c"
+} >>output1.txt 2>>error1.txt
+times	

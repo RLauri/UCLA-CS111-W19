@@ -1,0 +1,8 @@
+./simpsh --rdonly bigfile.txt --creat --excl --append --rdwr io2.txt \
+	--pipe --creat --excl --append --wronly error2.txt \
+        --command 0 1 4 cat --command 1 1 4 shuf \
+    	--command 1 1 4 wc -l --rdonly path.txt \
+	--command 1 1 4 time -p sleep 1 \
+ 	--command 5 3 4 ls --ail --command 2 1 4 wc -l \
+	--close 3 --wait
+

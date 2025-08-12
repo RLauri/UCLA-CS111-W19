@@ -1,0 +1,2 @@
+Error encountered opening file 'test6out.txt.'
+Error code: File exists.

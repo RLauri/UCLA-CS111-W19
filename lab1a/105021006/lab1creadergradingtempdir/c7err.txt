@@ -1,0 +1,2 @@
+Error encountered opening file 'b1s.txt.'
+Error code: Too many levels of symbolic links.

@@ -1,0 +1,11 @@
+#! /usr/local/bin/bash
+
+{
+cat < bigfile.txt 
+shuf < io2.txt 
+wc -l < io2.txt 
+time -p 
+sleep 1 
+ls -ail < path.txt | wc -l 
+} >>io2.txt 2>>error2.txt
+times

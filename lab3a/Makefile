@@ -1,5 +1,5 @@
-CC = g++
-CFLAGS = -Wall -Wextra -O2 -std=c++11 -o
+CC = g32
+CFLAGS = -Wall -Wextra -O2 -std=c++14 -o
 
 default: build
 

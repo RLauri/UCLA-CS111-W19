@@ -1,0 +1,8 @@
+./simpsh --rdwr bigfile.txt --creat --excl --append --wronly output1.txt \
+	--creat --excl --append --wronly error1.txt \
+	--pipe --command 0 4 2 shuf \
+	--pipe --command 3 6 2 sort -R \
+	--pipe --command 5 8 2 cat \ 
+	--command 7 1 2 wc -lLmw \
+	--command 0 1 2 find ~/. -type f -name "*.c" \
+	--close 6 --close 4 --close 8

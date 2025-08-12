@@ -1,0 +1,9 @@
+total 152
+drwxr-xr-x 3 lauri eeugrad  4096 Feb  8 23:43 .
+drwxr-xr-x 3 lauri eeugrad  4096 Feb  8 23:43 ..
+-rw-r--r-- 1 lauri eeugrad 53024 Feb  8 23:43 lab1-105021006.tar.gz
+-rw-r--r-- 1 lauri eeugrad 20176 Feb  8 23:22 lab1.c
+-rw-r--r-- 1 lauri eeugrad 50313 Feb  8 23:42 lab1C_105021006.pdf
+drwxr-xr-x 2 lauri eeugrad  4096 Feb  8 23:43 lab1creadergradingtempdir
+-rw-r--r-- 1 lauri eeugrad  1184 Feb  8 23:36 Makefile
+-rw-r--r-- 1 lauri eeugrad  1038 Feb  8 23:40 README

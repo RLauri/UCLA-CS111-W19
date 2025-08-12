@@ -1,0 +1,4 @@
+Option: --command, System time: 95 ms, User Time: 0 ms
+exit 0 sort 
+Option: --wait, System time: 66 ms, User Time: 0 ms
+children process(es) sum, System Time: 208513 ms, User Time: 7633787 ms

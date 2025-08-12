@@ -1,0 +1,2 @@
+Error encountered opening file 'a4.txt.'
+Error code: Not a directory.
